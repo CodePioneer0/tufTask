@@ -1,6 +1,6 @@
 # Interactive Wall Calendar
 
-Recruiter task submission: a responsive calendar component built with React + Vite and custom CSS, focused on clean component architecture, strong UX details, and polished visual implementation.
+A responsive calendar component built with React + Vite and custom CSS, focused on clean component architecture, strong UX details, and polished visual implementation.
 
 ## What is implemented
 
