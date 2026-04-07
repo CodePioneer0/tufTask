@@ -1,0 +1,70 @@
+.notes-panel {
+  background: var(--surface-soft);
+  border: 1px solid var(--border-color);
+  border-radius: 13px;
+  padding: 0.78rem;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.notes-heading-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.55rem;
+}
+
+.notes-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.88rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.notes-context {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.notes-textarea {
+  width: 100%;
+  margin-top: 0.48rem;
+  min-height: clamp(146px, 22vh, 188px);
+  flex: 1;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  resize: vertical;
+  outline: none;
+  background:
+    linear-gradient(to bottom, transparent, transparent),
+    repeating-linear-gradient(
+      transparent,
+      transparent 24px,
+      var(--notes-line) 25px,
+      transparent 26px
+    );
+  background-color: color-mix(in srgb, var(--surface) 88%, var(--surface-soft));
+  background-attachment: local;
+  font-size: 0.84rem;
+  line-height: 26px;
+  color: var(--text-main);
+  padding: 0.42rem 0.62rem;
+}
+
+.notes-textarea::placeholder {
+  color: color-mix(in srgb, var(--text-muted) 72%, transparent);
+}
+
+.notes-textarea:focus-visible {
+  border-color: color-mix(in srgb, var(--primary-blue) 45%, var(--border-color));
+  box-shadow: 0 0 0 3px var(--focus-ring);
+}
+
+@media (max-width: 920px) {
+  .notes-textarea {
+    min-height: clamp(136px, 19vh, 164px);
+  }
+}

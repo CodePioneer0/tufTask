@@ -1,0 +1,22 @@
+.app-container {
+  width: min(100%, 910px);
+  margin: 0 auto;
+  animation: app-enter 420ms ease-out;
+}
+
+@keyframes app-enter {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-container {
+    animation: none;
+  }
+}
